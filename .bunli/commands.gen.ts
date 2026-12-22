@@ -30,8 +30,8 @@ const metadata: Record<GeneratedNames, GeneratedCommandMeta> = {
       name: 'parse',
       description: 'Parse herbstclient attr output into JSON (default)',
       options: {
-        'space': { type: 'z.coerce.number.default', required: true, hasDefault: true, default: 4, description: 'Indent the JSON.stringify output', short: 's', schema: {"type":"zod","method":"default","args":[{"type":"unknown","raw":{"type":"NumericLiteral","start":4049,"end":4050,"loc":{"start":{"line":144,"column":44,"index":4049},"end":{"line":144,"column":45,"index":4050}},"extra":{"rawValue":4,"raw":"4"},"value":4}}]}, validator: '(val) => true' },
-        'escape': { type: 'z.boolean.default', required: true, hasDefault: true, default: false, description: 'Print values exactly as herbstclient printed them (quotes stay escaped inside strings)', short: 'e', schema: {"type":"zod","method":"default","args":[{"type":"unknown","raw":{"type":"BooleanLiteral","start":4175,"end":4180,"loc":{"start":{"line":148,"column":39,"index":4175},"end":{"line":148,"column":44,"index":4180}},"value":false}}]}, validator: '(val) => true' }
+        'space': { type: 'z.coerce.number.default', required: true, hasDefault: true, default: 4, description: 'Indent the JSON.stringify output', short: 's', schema: {"type":"zod","method":"default","args":[{"type":"unknown","raw":{"type":"NumericLiteral","start":397,"end":398,"loc":{"start":{"line":11,"column":44,"index":397},"end":{"line":11,"column":45,"index":398}},"extra":{"rawValue":4,"raw":"4"},"value":4}}]}, validator: '(val) => true' },
+        'escape': { type: 'z.boolean.default', required: true, hasDefault: true, default: false, description: 'Print values exactly as herbstclient printed them (quotes stay escaped inside strings)', short: 'e', schema: {"type":"zod","method":"default","args":[{"type":"unknown","raw":{"type":"BooleanLiteral","start":523,"end":528,"loc":{"start":{"line":15,"column":39,"index":523},"end":{"line":15,"column":44,"index":528}},"value":false}}]}, validator: '(val) => true' }
       },
       path: './src/commands/parse'
     }
